@@ -150,7 +150,7 @@ npm run lint
 npm run typecheck
 ```
 
-The tests cover the chunker, the RRF merge, the eval metrics, BM25, the RST reader, the citation check, questionnaire drafting and answer reuse, the Markdown, Notion and Slack readers, incremental sync, and the `/api/ask`, `/api/questionnaire` and `/api/traces` routes. They use a deterministic hash-based embedder, so they need no downloads, database or key. The Postgres test runs when `DATABASE_URL` is set. GitHub Actions runs lint, typecheck, tests and a production build, deploys the demo to GitHub Pages, runs the Postgres test against a pgvector service, and builds the Dockerfile. The Docker build has not run yet, since I have no Docker daemon here.
+The tests cover the chunker, the RRF merge, the eval metrics, BM25, the RST reader, the citation check, questionnaire drafting and answer reuse, the Markdown, Notion and Slack readers, incremental sync, and the `/api/ask`, `/api/questionnaire` and `/api/traces` routes. They use a deterministic hash-based embedder, so they need no downloads, database or key. The Postgres test runs when `DATABASE_URL` is set. GitHub Actions runs lint, typecheck, tests and a production build, publishes the demo to Cloudflare Pages, runs the Postgres test against a pgvector service, and builds the Dockerfile. The Docker build has not run yet, since I have no Docker daemon here.
 
 ## Data
 

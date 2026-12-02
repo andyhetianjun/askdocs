@@ -27,7 +27,7 @@ The `/eval/` page shows the measured results from the other docs as static table
 npm run build:demo       # copies data/index.json next to the pages, then a static Next.js export into demo/out
 ```
 
-The site is served from the top of its own address, so `basePath` is empty. To serve it from a sub-folder instead, set `DEMO_BASE_PATH` (for example `/askdocs`) before building. `.github/workflows/pages.yml` builds it on every push to main and deploys it with GitHub Pages.
+The site is served from the top of its own address, so `basePath` is empty. To serve it from a sub-folder instead, set `DEMO_BASE_PATH` (for example `/askdocs`) before building. `.github/workflows/pages.yml` builds it on every push to main and publishes it to Cloudflare Pages at askdocs.andyhe.ca.
 
 To look at it locally, serve the folder above `demo/out` under the name `askdocs`, for example by linking `demo/out` to `askdocs` in a temp folder and running a static file server there.
 
