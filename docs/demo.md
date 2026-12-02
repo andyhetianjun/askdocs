@@ -4,7 +4,7 @@ A version of askdocs that runs as a static website: https://askdocs.andyhe.ca/
 
 You type a question, and it shows the five passages from the Python docs that match best, with a link to each doc. There is no server. Your question never leaves the page.
 
-**What it does not do:** write answers live. A written answer needs a model, and a model needs an API key, so this demo shows the passages an answer would cite. The full app (see the README) writes answers and checks each sentence against its citation when you give it a key. If answers have been recorded with the harness in [RECORDING.md](../RECORDING.md), the page also has a "Recorded answers" section where you pick a question and see the recorded answer, the passages the model was given and the checker's verdict on each sentence. They are recorded once, not live calls. Without recordings that section is hidden.
+**What it does not do:** write answers live. A written answer needs a model, and a model needs an API key, so this demo shows the passages an answer would cite. The full app (see the README) writes answers and checks each sentence against its citation when you give it a key. If answers have been recorded with the harness in [RECORDING.md](../RECORDING.md), picking one of those questions (the example buttons, or the list of recorded questions under them) also shows the recorded answer above the search results, with the checker's verdict on each sentence. Clicking a citation like [3] opens the passage the model was given. They are recorded once, not live calls. Without recordings the list and the answer panel are hidden.
 
 ![The demo page](img/demo.png)
 
@@ -33,4 +33,4 @@ To look at it locally, serve the folder above `demo/out` under the name `askdocs
 
 ## Checked
 
-I built it and opened it in headless Chromium: the index loads, the model loads from the CDN and Hugging Face, "How do I limit a deque to the last few items?" returns the deque section first (similarity 0.61), and "How do I send an email with smtplib?" shows the "couldn't find this" notice. No console errors. I have not tested it on a phone or in Safari.
+I built it and opened it in headless Chromium: the index loads, the model loads from the CDN and Hugging Face, "How do I limit a deque to the last few items?" returns the deque section first (similarity 0.61), and "How do I send an email with smtplib?" shows the "couldn't find this" notice. No console errors. I also checked the layout at 390 px wide in a desktop browser, but I have not tested it on a real phone or in Safari.

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { Nav } from "./components/nav";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -11,16 +11,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body className="min-h-screen bg-stone-50 text-stone-900 antialiased">
+        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-10 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-sm">
+          Skip to content
+        </a>
         <header className="border-b border-stone-200 bg-white">
-          <nav className="mx-auto flex max-w-3xl items-center gap-6 px-4 py-3 text-sm">
-            <Link href="/" className="font-semibold">askdocs demo</Link>
-            <Link href="/eval/" className="text-stone-600 hover:text-stone-900">Eval results</Link>
-            <Link href="/traces/" className="text-stone-600 hover:text-stone-900">Traces</Link>
-            <a href="https://github.com/andyhetianjun/askdocs" className="ml-auto text-stone-600 hover:text-stone-900">Source</a>
-          </nav>
+          <Nav />
         </header>
-        <main className="mx-auto max-w-3xl px-4 py-8">{children}</main>
-        <footer className="mx-auto max-w-3xl px-4 pb-10 text-xs text-stone-500">
+        <main id="main" className="mx-auto max-w-4xl px-4 py-7 sm:py-9">{children}</main>
+        <footer className="mx-auto max-w-4xl px-4 pb-10 text-xs text-stone-600">
           Docs from the Python 3.12 standard library documentation, PSF license. Copyright Python Software Foundation.
         </footer>
       </body>
