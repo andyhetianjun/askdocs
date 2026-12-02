@@ -1,6 +1,6 @@
 # The browser demo
 
-A version of askdocs that runs as a static website: https://andyhetianjun.github.io/askdocs/
+A version of askdocs that runs as a static website: https://askdocs.andyhe.ca/
 
 You type a question, and it shows the five passages from the Python docs that match best, with a link to each doc. There is no server. Your question never leaves the page.
 
@@ -27,7 +27,7 @@ The `/eval/` page shows the measured results from the other docs as static table
 npm run build:demo       # copies data/index.json next to the pages, then a static Next.js export into demo/out
 ```
 
-The site is served under `/askdocs/`, so `demo/next.config.mjs` sets `basePath` to that. `.github/workflows/pages.yml` builds it on every push to main and deploys it with GitHub Pages.
+The site is served from the top of its own address, so `basePath` is empty. To serve it from a sub-folder instead, set `DEMO_BASE_PATH` (for example `/askdocs`) before building. `.github/workflows/pages.yml` builds it on every push to main and deploys it with GitHub Pages.
 
 To look at it locally, serve the folder above `demo/out` under the name `askdocs`, for example by linking `demo/out` to `askdocs` in a temp folder and running a static file server there.
 

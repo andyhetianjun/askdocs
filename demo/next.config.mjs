@@ -1,5 +1,7 @@
 // Static build of the browser demo: `npm run build:demo` (see scripts/build-demo.ts).
-const basePath = process.env.DEMO_BASE_PATH ?? "/askdocs";
+// The demo lives at the top of its own address (askdocs.andyhe.ca). Set DEMO_BASE_PATH to
+// serve it from a sub-folder instead, for example "/askdocs".
+const basePath = process.env.DEMO_BASE_PATH ?? "";
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {

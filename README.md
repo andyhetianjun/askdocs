@@ -4,7 +4,7 @@
 
 I built a small web app that answers questions about Python's standard library docs because I wanted to understand how "ask your docs" search actually finds the right passage, and how to measure whether it does. I picked Python's docs because I read them anyway.
 
-**Try it:** https://andyhetianjun.github.io/askdocs/ (search runs in your browser, no server and no key)
+**Try it:** https://askdocs.andyhe.ca/ (search runs in your browser, no server and no key)
 
 **Install in one line** (Node 20 or newer):
 

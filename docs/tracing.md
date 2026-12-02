@@ -8,7 +8,7 @@ Tracing records each step of one answer as a small timed record called a span, a
 
 ![The trace viewer showing one sample run](img/traces.png)
 
-You can look at real ones now on the demo's [Traces page](https://andyhetianjun.github.io/askdocs/traces/). Traces labelled "recorded" are built from the saved Claude Sonnet 5.5 recordings; "sample run" ones come from the real pipeline run with tracing on.
+You can look at real ones now on the demo's [Traces page](https://askdocs.andyhe.ca/traces/). Traces labelled "recorded" are built from the saved Claude Sonnet 5.5 recordings; "sample run" ones come from the real pipeline run with tracing on.
 
 ## Try it
 
